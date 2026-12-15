@@ -157,4 +157,29 @@
     </body>
 </html>
 [index2.html](https://github.com/user-attachments/files/36384506/index2.html)
-[index3.html](https://github.com/user-attachments/files/36384507/index3.html)[style.css](https://github.com/user-attachments/files/36384508/style.css)
+[index3.html](https://github.com/user-attachments/files/36384507/index3.html)
+[style.css](https://github.com/user-attachments/files/36384508/style.css)
+<img width="544" height="677" alt="staff6" src="https://github.com/user-attachments/assets/216aa79c-b53c-419c-849f-13c2915713ba" />
+<img width="750" height="920" alt="staff5" src="https://github.com/user-attachments/assets/aaf30289-a817-4df6-b5f1-d8d8810321c9" />
+<img width="1086" height="1448" alt="staff4" src="https://github.com/user-attachments/assets/eb89b9e7-fb2f-40f7-a743-ad11fefe1387" />
+<img width="1675" height="2201" alt="staff3" src="https://github.com/user-attachments/assets/d531aae8-624d-41cb-b728-b7924b5afd81" />
+<img width="791" height="1175" alt="staff2" src="https://github.com/user-attachments/assets/2f5f2b84-bf6b-49ee-8b15-fb382446a51b" />
+<img width="768" height="1094" alt="staff1" src="https://github.com/user-attachments/assets/2bd73746-5cb7-42b8-be75-f174d0f65f7c" />
+<img width="664" height="533" alt="map" src="https://github.com/user-attachments/assets/103ea2cb-1eab-4c63-b966-d685519a2982" />
+<img width="706" height="399" alt="main" src="https://github.com/user-attachments/assets/0038042f-2497-4d22-b9c7-b9c9163cc50e" />
+<img width="828" height="441" alt="logo" src="https://github.com/user-attachments/assets/f995ef11-8d95-4e17-bdfc-771af8c3f983" />
+<img width="804" height="603" alt="interior" src="https://github.com/user-attachments/assets/38191494-75d0-4784-846a-99d97159ade9" />
+<img width="750" height="750" alt="IMG_7011" src="https://github.com/user-attachments/assets/0c46b1d3-c128-4f83-9bcc-9d5bc1b9a5d6" />
+<img width="706" height="700" alt="sticker" src="https://github.com/user-attachments/assets/9327abb5-d32c-4695-9047-6d623034d25d" />
+<img width="750" height="750" alt="IMG_7010" src="https://github.com/user-attachments/assets/06bdac5b-11f0-48fd-9b1e-4df38c41fbda" />
+<img width="469" height="641" alt="hair6" src="https://github.com/user-attachments/assets/c516bc80-8a57-468a-b29b-33872e66947c" />
+<img width="804" height="803" alt="hair4" src="https://github.com/user-attachments/assets/8047abd9-924d-4fc4-85d4-203f4730db7c" />
+<img width="1206" height="1197" alt="hair3" src="https://github.com/user-attachments/assets/057c51a6-b587-486e-8ec1-f56469d2c167" />
+<img width="1206" height="1181" alt="hair2" src="https://github.com/user-attachments/assets/b1e315b2-03ee-4ed1-85ba-dfe495433f26" />
+<img width="1108" height="1477" alt="hair1" src="https://github.com/user-attachments/assets/1c9af45b-383f-43c4-ab29-2db838c3ab67" />
+<img width="1773" height="1960" alt="coachjacket" src="https://github.com/user-attachments/assets/2689d8ad-c184-42df-bba9-5d5426f5fc7f" />
+<img width="748" height="747" alt="hair5" src="https://github.com/user-attachments/assets/42c5f83e-4ba1-4820-9929-839d9726a129" />
+<img width="706" height="706" alt="cap" src="https://github.com/user-attachments/assets/e571a365-eab1-4aef-aad7-8cea869a221d" />
+<img width="706" height="1055" alt="candy" src="https://github.com/user-attachments/assets/e4e7655b-6386-44c3-9760-a2075dbb0dbd" />
+<img width="706" height="529" alt="about" src="https://github.com/user-attachments/assets/792debb2-9c3f-4898-b0db-4266cb995992" />
+
