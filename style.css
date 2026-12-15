@@ -1,0 +1,521 @@
+/*01.基本設定・配色*/
+*{
+    box-sizing: border-box;
+}
+:root { 
+    --cream:#eee4cb; 
+    --navy:#1f3554; 
+    --red:#b3312c; 
+    --ink:#282521; 
+    --line:#cbbfa7; 
+    --slide-height: clamp(180px, 42vw, 390px);
+}
+body {
+    background-color: #ded6c5;
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+.site {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    margin-left: 0;
+    margin-right: 0;
+    background-color:var(--cream); 
+}
+img {
+    display: block;
+    max-width: 100%;
+    background-color: var(--cream);
+}
+.center {
+    text-align: center;
+}
+
+/*02.ヘッダー・ナビゲーション*/
+header {
+    padding: 24px 24px 20px;
+    text-align: center;
+    background-color: var(--navy);
+}
+header h1{
+    margin: 0;    
+}
+.site-logo{
+    width: 200px;
+    border-radius: 10px;
+    margin: 0 auto 8px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 26px;
+    border-top: 1px solid var(--line);
+    padding-top: 13px;
+}
+nav a {
+    color: var(--cream);
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 2px 0;
+    border-bottom: 2px solid transparent;
+}
+nav a[aria-current="page"]{
+    border-bottom-color: var(--red);
+}
+
+/*03.セクション・見出し*/
+.dark,
+.light {
+    padding: 35px 25px;
+    width: 100%;
+}
+.dark {
+    background-color: var(--navy);
+    color: var(--cream);
+}
+.light {
+    background-color: var(--cream);
+    color: var(--ink);
+}
+section h2 {
+    text-align: center;
+    font-size: clamp(25px, 3.6vw,34px);
+    letter-spacing: 0.5px;
+    line-height: 1.35;
+    margin: 0 0 7px;
+}
+.light h2,.page-heading h2 {
+    color: var(--navy);
+}
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    margin: 0 0 23px;
+}
+.page-heading {
+    padding: 24px 22px 26px;
+    text-align: center;
+}
+.page-heading .subtitle {
+    margin: 8px 0 0;
+}
+
+/*04.ボタン・リンク*/
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--red);
+    color: white;
+    font-weight: bold;
+    padding: 10px 23px;
+    border-radius: 9px;
+}
+.gallery a {
+    color: var(--cream);
+}
+
+/*05.HOMEの背景・トップ背景*/
+.hero {
+    text-align: center;
+    padding: 30px 32px 38px;
+}
+.hero-image {
+    width: 100%;
+    height: var(--slide-height);
+    object-fit: cover;
+    border-radius: 24px;
+}
+.hero > .hero-image {
+    max-width: 900px;
+    margin: auto;
+}
+.hero p {
+    margin: 4px 0 16px;
+}
+
+/*06.店内写真スライドショー*/
+.slideshow {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.slide-choice {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+.slide-window {
+    overflow: hidden;
+    border-radius: 24px;
+}
+.slide-track {
+    display: flex;
+    transition: transform 0.35s ease;
+}
+.slide-track > .hero-image {
+    flex: 0 0 100%;
+    min-width: 0;
+    border-radius: 0;
+}
+/* 手動切り替え：写真1〜4 */
+#photo1:checked ~ .slide-window .slide-track {
+    transform: translateX(0);
+}
+#photo2:checked ~ .slide-window .slide-track {
+    transform: translateX(-100%);
+}
+#photo3:checked ~ .slide-window .slide-track {
+    transform: translateX(-200%);
+}
+#photo4:checked ~ .slide-window .slide-track {
+    transform: translateX(-300%);
+}
+/* 左右の矢印 */
+.slide-controls {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--slide-height);
+    pointer-events: none;
+    z-index: 2;
+}
+#photo1:checked ~ .controls1,
+#photo2:checked ~ .controls2,
+#photo3:checked ~ .controls3,
+#photo4:checked ~ .controls4 {
+    display: block;
+}
+.slide-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    font-size: 36px;
+    line-height: 1;
+    color: white;
+    text-shadow: 0 1px 5px black;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 50%;
+    pointer-events: auto;
+    user-select: none;
+}
+.slide-arrow.prev {
+    left: 0;
+}
+.slide-arrow.next {
+    right: 0;
+}
+/* 写真選択ボタン */
+.slide-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    height: 32px;
+}
+.slide-dots label {
+    width: 12px;
+    height: 12px;
+    border: 1px solid var(--cream);
+    border-radius: 50%;
+    cursor: pointer;
+}
+#photo1:checked ~ .slide-dots label[for="photo1"],
+#photo2:checked ~ .slide-dots label[for="photo2"],
+#photo3:checked ~ .slide-dots label[for="photo3"],
+#photo4:checked ~ .slide-dots label[for="photo4"] {
+    background: var(--cream);
+}
+.slide-choice:focus-visible ~ .slide-dots {
+    outline: 2px solid var(--cream);
+}
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+/* 自動再生・停止 */
+.slide-playback {
+    text-align: center;
+    padding-bottom: 10px;
+}
+.slide-playback label {
+    display: inline-block;
+    cursor: pointer;
+    border: 1px solid var(--cream);
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 13px;
+}
+.slide-playback .slide-stop,
+#photoAuto:checked ~ .slide-playback .slide-play {
+    display: none;
+}
+#photoAuto:checked ~ .slide-playback .slide-stop {
+    display: inline-block;
+}
+#photoAuto:checked ~ .slide-window .slide-track {
+    animation: shop-slides 16s infinite;
+    transition: none;
+}
+@keyframes shop-slides {
+    0%, 21% { transform: translateX(0); }
+    25%, 46% { transform: translateX(-100%); }
+    50%, 71% { transform: translateX(-200%); }
+    75%, 96% { transform: translateX(-300%); }
+    100% { transform: translateX(0); }
+}
+
+/*07.スタッフ・ヘアスタイル*/
+.gallery img 
+.hair-gallery img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+/*スタッフ紹介*/
+.staff-gallery {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 20px 15px;
+    max-width: 740px;
+    margin: 30px auto;    
+}
+.staff-card {
+    grid-column: span 2;
+    width: 100%;
+    max-width: 150px;
+    justify-self: center;
+    text-align: center;
+}
+.staff-card img {
+    height: 200px;
+}
+.staff-card:first-child {
+    grid-column: 2 /span 2;
+}
+.staff-card .staff-role {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--red);
+    margin: 5px 0;
+}
+.staff-card h3 {
+    font-size: 18px;
+    color: var(--navy);
+    margin: 5px 0;
+}
+/* ヘアスタイル紹介 */
+.hair-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 20px;
+    max-width: 540px;
+    margin: 30px auto;
+    padding: 0 16px 24px;
+}
+.hair-gallery img {
+    aspect-ratio: 1/1;
+}
+
+/* 08.店舗案内*/
+.shop-guide .dark > p:not(.subtitle):not(.center),
+.shop-guide .light > p:not(.subtitle):not(.center),
+.shop-guide section > ul,
+.shop-guide section > ol {
+    width: fit-content;
+    max-width: 100%;
+    margin: 15px auto;
+    text-align: left;
+}
+.shop-guide ul,
+.shop-guide ol {
+    padding-left: 25px;
+}
+ul { 
+    list-style-type: square;}
+ol { 
+    list-style-type: decimal-leading-zero;}
+li { 
+    margin-bottom: 5px;}
+li::marker {
+    color: var(--red);
+    font-weight: bold;
+}
+
+/*09.営業時間*/
+table {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+th,
+td {
+    border-bottom-width: 1px;
+    border-bottom-style: solid; 
+    border-bottom-color:  var(--line);
+    padding: 12px 8px;
+    text-align: left;
+}
+th {
+    color: inherit;
+    font-size: 14px;
+}
+td:last-child {
+    text-align: right;
+}
+
+/*10.アクセス画像*/
+.access-photo {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+.access-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/*11.グッズ*/
+/*HOMEのグッズ紹介*/
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+.gallery a {
+    display: block;
+    text-align: left;
+    text-decoration: none;
+    color: var(--cream);
+}
+.gallery img {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: transparent;
+    padding: 0;
+    border-radius: 13px;
+    margin: 0 auto;
+}
+.gallery span {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+/*GOODSページ*/
+.goods-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 800px;
+    margin: 28px auto;
+}
+.goods-item{
+    background-color: var(--cream);
+    color: var(--ink);
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    text-align: center;
+    overflow: hidden;
+}
+.goods-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: transparent;
+    border-radius: 8px;
+}
+.goods-item h3{
+    color: var(--navy);
+    font-size: clamp(15px, 2.5vw, 22px);
+    letter-spacing: 1px;
+    line-height: 1.4;
+    margin: 15px 0 4px;
+    overflow-wrap: anywhere;
+} 
+.goods-item p {
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+.goods-note {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 14px;
+    text-align: center;
+}
+
+/*12.フッター*/
+footer {
+    background-color: var(--navy);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 12px;
+    border-top: 1px solid #53647b;
+}
+footer p {
+    margin: 4px 0;
+}
+
+/*13.スマホ対応*/
+@media (max-width: 600px) {
+    .staff-gallery {
+        gap: 24px 15px;
+    }
+
+    .staff-card {
+        width: calc((100% - 15px) / 2);
+        max-width: 150px;
+    }
+
+    .hair-gallery,
+    .goods-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px 15px;
+    }
+
+    .home-page {
+        background-attachment: scroll;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slide-track {
+        transition: none;
+    }
+
+    #photoAuto:checked ~ .slide-window .slide-track {
+        animation: shop-slides 16s steps(1, end) infinite;
+    }
+}
